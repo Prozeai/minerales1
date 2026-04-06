@@ -1,0 +1,39 @@
+{
+  "extrasGlobales": {
+    "hamburguesas": [
+      { "nombre": "Medallon extra", "precio": 1500, "tipo": "cantidad", "max" : 3 },
+      { "nombre": "Bacon", "precio": 1500, "tipo": "check" },
+      { "nombre": "Huevo", "precio": 900, "tipo": "check" }
+    ]
+  },
+
+  "productos": [
+    {
+      "nombre": "Quintuple Cheddar",
+      "precio": 20500,
+      "categoria": "imperdibles",
+      "descripcion": "Contiene quintuple medallón de carne, quintuple queso cheddar + papas",
+      "imagen": "Images/Products/QuintupleCheddar.png",
+      "disponible": true,
+      "extrasRef": ["hamburguesas"]
+    },
+    {
+      "nombre": "Yankee Doble",
+      "precio": 15000,
+      "categoria": "imperdibles", 
+      "descripcion": "Contiene doble medallón de carne, queso cheddar y bacon crocante + papas",
+      "imagen": "Images/Products/YankeeDoble.png",
+      "disponible": true,
+      "extrasRef": ["hamburguesas"]
+    },
+    {
+      "nombre": "Blue Power",
+      "precio": 12500,
+      "categoria": "imperdibles",
+      "descripcion": "Contiene un medallón de carne de 130gr, queso roquefort, queso mozzarella y queso cheddar + papas",
+      "imagen": "Images/Products/BluePower.jpg",
+      "disponible": true,
+      "extrasRef": ["hamburguesas"]
+    }
+  ]
+}

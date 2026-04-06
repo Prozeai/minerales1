@@ -1,0 +1,322 @@
+{
+  "tituloPagina": "Planeta Burger",
+  "nombreNegocio": "Planeta Burger",
+  "telefono": "5491166905182",
+  "ubicacionLink": "",
+  "moneda": "$",
+  "logo": "Images/CompanyLogo.png",
+  "favicon": "Images/Favicon.png",
+  "footerTexto": "© 2026 Planeta Burger",
+  "tituloRedes": "Seguinos en las redes ...",
+
+  "tema": {
+    "pantallaCarga": {
+      "colorFondo": "#000000",
+      "colorTexto": "#FFC300",
+      "duracion": 2750
+    },
+
+    "logos": {
+      "headerAncho": "55px",
+      "headerAlto": "55px",
+      "logoOffsetX": "5px",
+      "tituloOffsetX": "90px",
+
+      "pantallaCargaAncho": "150px",
+      "pantallaCargaAlto": "150px",
+
+      "mobileHeaderAncho": "38px",
+      "mobileHeaderAlto": "38px",
+      "logoOffsetXMobile": "5px",
+      "tituloOffsetXMobile": "50px",
+      "tituloSizeMobile": "16px",
+
+      "pantallaAltaCargaAncho": "300px",
+      "pantallaAltaCargaAlto": "300px",
+
+      "desktopGrandeCargaAncho": "300px",
+      "desktopGrandeCargaAlto": "300px",
+
+      "ocultarTextoPantallaCarga": true
+    },
+
+    "general": {
+      "colorFondoPagina": "#000000",
+      "colorOverlayModal": "rgba(0,0,0,0.75)"
+    },
+
+    "header": {
+      "colorFondo": "#000000",
+      "colorTextoTitulo": "#FF8733",
+      "sombra": "0 2px 12px rgba(0,0,0,0.45)"
+    },
+
+    "botonesHeader": {
+      "colorBordeHorarios": "#ffffff",
+      "grosorBordeHorarios": "0px",
+
+      "colorFondoBuscar": "#000000",
+      "colorTextoBuscar": "#333333",
+      "colorBordeBuscar": "#ffffff",
+      "grosorBordeBuscar": "0px",
+
+      "colorFondoMaps": "#000000",
+      "colorTextoMaps": "#ffffff",
+      "colorBordeMaps": "#ffffff",
+      "grosorBordeMaps": "0px",
+
+      "colorFondoCarrito": "#000000",
+      "colorTextoCarrito": "#ffffff",
+      "colorBordeCarrito": "#ffffff",
+      "grosorBordeCarrito": "0px"
+    },
+
+    "buscador": {
+      "colorOverlay": "#000000",
+
+      "colorInputFondo": "#ffffff",
+      "colorInputTexto": "#333333",
+      "colorInputBorde": "#d0d0d0",
+      "grosorBordeInput": "1px",
+
+      "colorBotonVolverFondo": "#f3f3f3",
+      "colorBotonVolverTexto": "#333333",
+      "colorBotonVolverBorde": "#d0d0d0",
+      "grosorBordeBotonVolver": "1px",
+
+      "colorTextoVacio": "#ffffff"
+    },
+
+    "estadoNegocio": {
+      "colorFondoAbierto": "#188519",
+      "colorTextoAbierto": "#ffffff",
+      "colorFondoCerrado": "#b22222",
+      "colorTextoCerrado": "#ffffff"
+    },
+
+    "slider": {
+      "colorFondo": "#000000",
+      "colorBordeFondo": "#ffffff",
+      "grosorBordeFondo": "0px",
+      "colorBordeImagen": "#ffffff",
+      "grosorBordeImagen": "0px",
+      "sombraImagen": "0 6px 18px rgba(0,0,0,0.35)"
+    },
+
+    "categorias": {
+      "colorFondoSeccion": "#000000",
+
+      "colorFondoBoton": "#171717",
+      "colorFondoBotonHover": "#3a3a3a",
+      "colorTextoBoton": "#ffffff",
+      "colorBordeBoton": "#ffffff",
+      "grosorBordeBoton": "0px"
+    },
+
+    "productos": {
+      "colorFondoCard": "#1f1f1f",
+      "colorTextoNombre": "#ffffff",
+      "colorTextoDescripcion": "#c7c7c7",
+      "colorPrecio": "#ffffff",
+      "colorBordeCardActivo": "#ffffff",
+      "grosorBordeCardActivo": "0px",
+      "sombraCard": "0 10px 25px rgba(0,0,0,0.25)",
+
+      "colorEstadoDisponible": "#39b54a",
+      "colorEstadoAgotado": "#ff4d4d",
+      "mostrarDescripcionPreview": true
+    },
+
+    "carrito": {
+      "colorFondo": "#1b1b1b",
+      "colorTexto": "#ffffff",
+      "colorBorde": "#FFFFFF",
+      "grosorBorde": "1.5px",
+      "sombra": "0 10px 25px rgba(0,0,0,0.35)"
+    },
+
+    "botones": {
+      "colorFondoPrincipal": "#188519",
+      "colorTextoPrincipal": "#ffffff",
+      "colorBordePrincipal": "#ffffff",
+      "grosorBordePrincipal": "0px",
+
+      "colorFondoSecundario": "#188519",
+      "colorTextoSecundario": "#ffffff",
+      "colorBordeSecundario": "#ffffff",
+      "grosorBordeSecundario": "0px",
+
+      "colorFondoCancelar": "#c62828",
+      "colorTextoCancelar": "#ffffff",
+      "colorBordeCancelar": "#ffffff",
+      "grosorBordeCancelar": "0px",
+
+      "colorFondoEditar": "#1e88e5",
+      "colorTextoEditar": "#ffffff",
+      "colorBordeEditar": "#1e88e5",
+      "grosorBordeEditar": "1px",
+
+      "colorFondoEliminar": "#c62828",
+      "colorTextoEliminar": "#ffffff",
+      "colorBordeEliminar": "#ffffff",
+      "grosorBordeEliminar": "0px"
+  },
+
+    "modal": {
+      "colorFondo": "#000000",
+      "colorTextoTitulo": "#ffffff",
+      "colorTextoContenido": "#d6d6d6",
+      "colorBordeHorarios": "#ffffff",
+      "grosorBordeHorarios": "1px",
+      "sombra": "0 10px 25px rgba(0,0,0,0.45)"
+    },
+
+    "extras": {
+      "colorFondoItem": "#252525",
+      "colorFondoItemHover": "#313131",
+      "colorTexto": "#ffffff"
+    },
+
+    "formularios": {
+      "colorFondoInput": "#222222",
+      "colorTextoInput": "#ffffff",
+      "colorBordeInput": "#3b3b3b",
+      "grosorBordeInput": "1.5px",
+
+      "colorFondoTextarea": "#222222",
+      "colorTextoTextarea": "#ffffff",
+      "colorBordeTextarea": "#3b3b3b",
+      "grosorBordeTextarea": "1.5px",
+
+      "colorFondoSelect": "#222222",
+      "colorTextoSelect": "#ffffff",
+      "colorBordeSelect": "#3b3b3b",
+      "grosorBordeSelect": "1.5px",
+
+      "colorFondoResumen": "#242424",
+      "colorTextoResumen": "#ffffff"
+    },
+
+    "footer": {
+      "colorFondo": "#000000",
+      "colorTextoTitulo": "#ffffff",
+      "colorTextoCopy": "#cfcfcf"
+    },
+
+    "botonFlotante": {
+      "colorFondo": "#188519",
+      "colorTexto": "#ffffff",
+      "colorBorde": "#FFFFFF",
+      "grosorBorde": "0px",
+      "sombra": "0 8px 20px rgba(0,0,0,0.35)"
+    },
+
+    "contenedorBotonPedido": {
+      "colorFondo": "#000000",
+      "colorBorde": "#ffffff",
+      "grosorBorde": "0px"
+    },
+
+    "bordes": {
+      "radioBotones": "8px",
+      "radioBotonFlotante": "12px",
+      "radioCards": "14px",
+      "radioImagenes": "16px",
+      "radioInputs": "8px",
+      "radioModal": "14px",
+      "radioItemsExtras": "6px",
+      "radioCategorias": "20px",
+      "radioCarrito": "14px"
+    }
+  },
+
+  "sliderImagenes": [
+    {
+      "imagen": "Images/Products/QuintupleCheddar.png",
+      "producto": "Quintuple Cheddar"
+    },
+    {
+      "imagen": "Images/Products/YankeeDoble.png",
+      "producto": "Yankee Doble"
+    },
+    {
+      "imagen": "Images/Products/BluePower.jpg",
+      "producto": "Blue Power"
+    }
+  ],
+
+  "horarios": [
+    {
+      "dia": "Lunes",
+      "rangos": ["13:00-16:00", "20:00-02:00"]
+    },
+    {
+      "dia": "Martes",
+      "rangos": ["13:00-16:00", "18:00-02:00"]
+    },
+    {
+      "dia": "Miércoles",
+      "rangos": ["13:00-16:00", "20:00-05:00"]
+    },
+    {
+      "dia": "Jueves",
+      "rangos": ["13:00-16:00", "20:00-02:00"]
+    },
+    {
+      "dia": "Viernes",
+      "rangos": ["13:00-16:00", "20:00-03:00"]
+    },
+    {
+      "dia": "Sábado",
+      "rangos": ["08:30-20:00", "20:00-07:00"]
+    },
+    {
+      "dia": "Domingo",
+      "rangos": ["20:00-23:30"]
+    }
+  ],
+
+  "categorias": [
+    { "id": "imperdibles", "nombre": "Imperdibles", "icono": "Images/Categories/Imperdibles.png" },
+    { "id": "bebidas", "nombre": "Bebidas", "icono": "Images/Categories/Bebidas.png" },
+    { "id": "promos", "nombre": "Promos", "icono": "Images/Categories/Promos.png" }
+  ],
+
+  "opcionesEntrega": {
+    "retiroLocal": {
+      "habilitado": true,
+      "label": "Retiro en el local",
+      "placeholderComentario": "Ej: paso a buscar a las 22:30 hs",
+      "textoDireccionLocal": "Direccion: Burazaco, Buenos Aires"
+    },
+    "envio": {
+      "habilitado": true,
+      "tipo": "gratis",
+      "placeholderComentario": "Ej: entregar a las 22 hs, tocar timbre"
+    }
+  },
+
+  "opcionesPago": {
+    "transferencia": {
+      "habilitado": true,
+      "label": "Transferencia"
+    },
+    "efectivo": {
+      "habilitado": true,
+      "label": "Efectivo"
+    }
+  },
+
+  "redes": [
+    {
+      "nombre": "Instagram",
+      "link": "https://www.instagram.com/planetaburguer_burzaco/?hl=es",
+      "icono": "Images/SocialMedia/Instagram.png"
+    },
+    {
+      "nombre": "Facebook",
+      "link": "https://www.facebook.com/profile.php?id=61587363440511",
+      "icono": "Images/SocialMedia/Facebook.png"
+    }
+  ]
+}
